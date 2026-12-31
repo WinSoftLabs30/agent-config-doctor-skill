@@ -66,7 +66,7 @@ conventions, dated decisions) for Node, Python and other stacks. The same templa
 
 ## Paid edition
 
-The paid edition — **Agent Config Doctor** ([Agensi listing](https://www.agensi.io/skills/agents-md-grader-make-your-agent-follow-the-rules)) — adds the CLI (`acd` / `node src/index.ts
+The paid edition — **Agent Config Doctor** ([Agensi listing](https://www.agensi.io/r/WINSOFTLABS30?to=/skills/agents-md-grader-make-your-agent-follow-the-rules)) — adds the CLI (`acd` / `node src/index.ts
 [path]`) that does the whole audit in one command: automatic file discovery, the score
 and evidence table, `--json`, `--out report.md`, `--min-score <n>` for CI, `starter
 --stack node|python|other`, automatic secret redaction, stack detection from lockfiles and
